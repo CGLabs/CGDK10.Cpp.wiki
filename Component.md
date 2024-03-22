@@ -68,7 +68,7 @@ CGDK10.server.admin_host_agent<br/>
 ### CGDK10.examples<br/>
 <br/>
 
-### [CGDK.buffer](https://github.com/CGLabs/CGDK.buffer)<br/>
+### CGDK.buffer<br/>
 [CGDK::buffer (C++)](https://github.com/CGLabs/CGDK.buffer/tree/master/C%2B%2B) <br/>
 [CGDK.buffer (C#)](https://github.com/CGLabs/CGDK.buffer/tree/master/C%23) <br/>
 <br/>
