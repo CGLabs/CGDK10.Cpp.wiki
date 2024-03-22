@@ -68,9 +68,9 @@ CGDK10.server.admin_host_agent<br/>
 ### CGDK10.examples<br/>
 <br/>
 
-### CGDK.buffer<br/>
-CGDK::buffer (C++)
-CGDK.buffer (C#)
+### [CGDK.buffer](https://github.com/CGLabs/CGDK.buffer)<br/>
+[CGDK::buffer (C++)](https://github.com/CGLabs/CGDK.buffer/tree/master/C%2B%2B) <br/>
+[CGDK.buffer (C#)](https://github.com/CGLabs/CGDK.buffer/tree/master/C%23) <br/>
 <br/>
 
 ### CGDK.containers<br/>
@@ -78,7 +78,7 @@ CGDK.buffer (C#)
 
 
 ### Extra<br/>
-CGDK.asio<br/>
-CGDK.Fsocket (forn unreal)<br/>
-CGDK.FDB (redis)<br/>
-CGDK10 for C#<br/>
+[CGDK.asio](https://github.com/CGLabs/CGDK.asio) <br/>
+[CGDK.Fsocket (for unreal)](https://github.com/CGLabs/CGDK.Fsocket)<br/>
+[CGDK.FDB](https://github.com/CGLabs/CGDK.FDB)<br/>
+[CGDK10 for C#](https://github.com/CGLabs/CGDK10.Csharp)<br/>
