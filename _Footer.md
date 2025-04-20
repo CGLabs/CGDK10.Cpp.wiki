@@ -3,35 +3,38 @@
   - system.crypt
 
 # net
-  ## net.socket
+  net.socket
     - socket
     - socket.http
     - socket.mail
 
-  ## net.p2p
+  net.p2p
     ### p2p
       - turn.client
       - turn.server
 
-  ## net.update
+  net.update
     -update
 
 # server
-  ## server.system
+  server.system
     - group
     - log
     - service
     - time_event
-  ## server.query
+
+  server.query
     - query
     - rdb.odbc
     - rdb.oledb
     - redis
     - server.http_api
     - server.web
-  ## server.service
+
+  server.service
     - doss
-  ## server.admin
+
+  server.admin
     - admin_server
     - host_agent.server
     - admin_server.service
