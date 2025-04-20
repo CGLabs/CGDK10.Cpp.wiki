@@ -34,7 +34,7 @@
   server.service
   - doss
 
-  server.admin
+# server.admin
   - admin_server
   - host_agent.server
   - admin_server.service
