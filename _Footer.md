@@ -4,37 +4,37 @@
 
 # net
   net.socket
-    - socket
-    - socket.http
-    - socket.mail
+  - socket
+  - socket.http
+  - socket.mail
 
   net.p2p
-    - p2p
-      - turn.client
-      - turn.server
+  - p2p
+    - turn.client
+    - turn.server
 
   net.update
     -update
 
 # server
   server.system
-    - group
-    - log
-    - service
-    - time_event
+  - group
+  - log
+  - service
+  - time_event
 
   server.query
-    - query
-    - rdb.odbc
-    - rdb.oledb
-    - redis
-    - server.http_api
-    - server.web
+  - query
+  - rdb.odbc
+  - rdb.oledb
+  - redis
+  - server.http_api
+  - server.web
 
   server.service
-    - doss
+  - doss
 
   server.admin
-    - admin_server
-    - host_agent.server
-    - admin_server.service
+  - admin_server
+  - host_agent.server
+  - admin_server.service
