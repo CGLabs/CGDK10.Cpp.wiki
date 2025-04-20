@@ -14,7 +14,7 @@
     - turn.server
 
   net.update
-    -update
+  - update
 
 # server
   server.system
